@@ -29,7 +29,7 @@ export function useColorMode(): UseColorModeReturn {
     setTheme(resolvedTheme === "dark" ? "light" : "dark");
   };
   return {
-    colorMode: resolvedTheme as ColorMode,
+    colorMode: (resolvedTheme ?? "dark") as ColorMode,
     setColorMode: setTheme,
     toggleColorMode,
   };

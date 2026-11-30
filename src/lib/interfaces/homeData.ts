@@ -6,7 +6,9 @@ interface Hero {
   description: LocaleString;
   cta: LocaleString;
   ctaUrl: string;
-  image?: any; // Sanity image object
+  locationCta: LocaleString;
+  locationCtaUrl: string;
+  image?: string;
   imageCaption?: LocaleString;
 }
 
@@ -18,7 +20,7 @@ interface SignatureDishes {
 interface About {
   title: LocaleString;
   description: LocaleString;
-  image?: any;
+  image?: string;
   imageCaption?: LocaleString;
 }
 
