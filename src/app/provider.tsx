@@ -14,9 +14,8 @@ export default function Provider(props: {
     <ChakraProvider value={defaultSystem}>
       <ThemeProvider
         attribute="class"
-        // Use system so server/client start from same neutral state
-        defaultTheme="system"
-        enableSystem={true}
+        defaultTheme="dark"
+        enableSystem={false}
         disableTransitionOnChange
       >
           <AppDataProvider initialData={props.initialData}>

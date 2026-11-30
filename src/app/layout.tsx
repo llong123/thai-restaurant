@@ -120,7 +120,12 @@ export default async function RootLayout({
   const initialData = await getInitialAppData();
 
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html
+      lang="en"
+      className="dark"
+      style={{ colorScheme: "dark" }}
+      suppressHydrationWarning
+    >
       <body>
         <script
           type="application/ld+json"
